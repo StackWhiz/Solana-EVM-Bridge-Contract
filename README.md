@@ -48,8 +48,8 @@ The architecture of the Solana-EVM Bridge consists of:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/0xcrypto102/sol_bridge.git
-cd sol_bridge
+git clone https://github.com/StackWhiz/Solana-EVM-Bridge-Contract.git
+cd sol_evm_bridge_contract
 
 ```
 
@@ -120,5 +120,5 @@ If you encounter any issues or have questions about the project, feel free to op
 
 ## EVM Contract Source
 ```bash
-https://github.com/0xGoldMaker/sol-bridge-evm-contract
+https://github.com/StackWhiz/Solana-EVM-Bridge-Contract
 ```
